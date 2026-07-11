@@ -1,2 +1,11 @@
-# Dashboard-UI
-view demo link=[https://www.figma.com/make/RBT3VfrsgGteeUPRDciaIo/Dashboard-UI-Design?fullscreen=1&t=emVEF6C0exVV0twT-1&code-node-id=0-9]
+
+  # Dashboard UI Design
+
+  This is a code bundle for Dashboard UI Design. The original project is available at https://www.figma.com/design/RBT3VfrsgGteeUPRDciaIo/Dashboard-UI-Design.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
